@@ -1,6 +1,13 @@
 {
   "news": [
     {
+      "id": "e20261220100856386046900",
+      "kind": "own",
+      "title": "Freelook",
+      "text": "Freelook is blocked on Hypixel!",
+      "date": "2026-12-20T08:08:56Z"
+    },
+    {
       "id": "e20261219211339159577500",
       "kind": "own",
       "title": "New functions!",
